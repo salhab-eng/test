@@ -1,0 +1,7 @@
+activity_id,trade,start_day,end_day,crew_count,requires_laydown,material_source_zone
+A1,earthwork,1,7,3,true,Z1
+A2,concrete,3,10,3,true,Z1
+A3,steel,8,14,2,false,Z2
+A4,mep,10,18,2,true,Z3
+A5,finishes,15,21,2,false,Z4
+A6,earthwork,12,20,3,true,Z1
