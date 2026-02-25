@@ -1,0 +1,6 @@
+[
+  {"id": "Z1", "x": 0, "y": 0, "width": 4, "height": 3},
+  {"id": "Z2", "x": 6, "y": 0, "width": 4, "height": 3},
+  {"id": "Z3", "x": 0, "y": 5, "width": 4, "height": 3},
+  {"id": "Z4", "x": 6, "y": 5, "width": 4, "height": 3}
+]
