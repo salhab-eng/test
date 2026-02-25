@@ -1,0 +1,156 @@
+:root {
+  color-scheme: light;
+  --sky: #dff2ff;
+  --grass: #94d66f;
+  --path: #d6c2a9;
+  --person: #2f2f2f;
+  --shirt: #2f80ed;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  font-family: Arial, Helvetica, sans-serif;
+  background: linear-gradient(var(--sky) 55%, var(--grass) 55%);
+}
+
+.scene {
+  width: min(90vw, 860px);
+}
+
+h1 {
+  text-align: center;
+  margin: 0 0 1rem;
+  color: #1b365d;
+}
+
+.park {
+  position: relative;
+  height: clamp(260px, 45vw, 360px);
+  border-radius: 20px;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 15% 15%, #ffffffa8 0 18%, transparent 19%),
+    linear-gradient(#bce4ff 0 48%, #8fda6f 48% 100%);
+  border: 2px solid #8fc7ff;
+}
+
+.path {
+  position: absolute;
+  left: -5%;
+  right: -5%;
+  top: 55%;
+  height: 95px;
+  background: var(--path);
+  border-radius: 999px;
+  transform: rotate(-6deg);
+  box-shadow: inset 0 6px 14px #0000001f;
+}
+
+.person {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 36px;
+  height: 90px;
+  transform-origin: center bottom;
+  animation: movePerson 8s linear infinite;
+}
+
+.head {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: #f0b58d;
+  margin: 0 auto;
+}
+
+.body {
+  width: 18px;
+  height: 30px;
+  margin: 2px auto 0;
+  background: var(--shirt);
+  border-radius: 8px;
+}
+
+.arm,
+.leg {
+  position: absolute;
+  background: var(--person);
+  border-radius: 99px;
+  transform-origin: top center;
+}
+
+.arm {
+  width: 6px;
+  height: 24px;
+  top: 24px;
+}
+
+.arm-left {
+  left: 7px;
+  animation: swingLeft 0.65s ease-in-out infinite alternate;
+}
+
+.arm-right {
+  right: 7px;
+  animation: swingRight 0.65s ease-in-out infinite alternate;
+}
+
+.leg {
+  width: 7px;
+  height: 30px;
+  top: 52px;
+}
+
+.leg-left {
+  left: 10px;
+  animation: swingRight 0.65s ease-in-out infinite alternate;
+}
+
+.leg-right {
+  right: 10px;
+  animation: swingLeft 0.65s ease-in-out infinite alternate;
+}
+
+@keyframes movePerson {
+  0% {
+    transform: translate(4%, 165px) scale(0.95);
+  }
+  25% {
+    transform: translate(30vw, 145px) scale(0.98);
+  }
+  50% {
+    transform: translate(53vw, 122px) scale(1);
+  }
+  75% {
+    transform: translate(72vw, 138px) scale(0.98);
+  }
+  100% {
+    transform: translate(96vw, 168px) scale(0.95);
+  }
+}
+
+@keyframes swingLeft {
+  from {
+    transform: rotate(20deg);
+  }
+  to {
+    transform: rotate(-20deg);
+  }
+}
+
+@keyframes swingRight {
+  from {
+    transform: rotate(-20deg);
+  }
+  to {
+    transform: rotate(20deg);
+  }
+}
